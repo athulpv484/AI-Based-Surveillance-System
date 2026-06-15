@@ -1,0 +1,9 @@
+flask
+opencv-python
+ultralytics
+numpy
+torch
+torchvision
+pandas
+matplotlib
+Pillow
